@@ -14,12 +14,12 @@ export default function SplashScreen({ navigation }) {
       <View style={styles.content}>
         <Text style={styles.ball}>⚽</Text>
         <Text style={styles.title}>FOOTBALL{'\n'}LIFE</Text>
-        <Text style={styles.sub}>Do pelado ao estádio do mundo.</Text>
+        <Text style={styles.sub}>Ser o GOAT só depende de você.</Text>
       </View>
 
       <TouchableOpacity
         style={styles.btn}
-        onPress={() => navigation.navigate('Game')}
+        onPress={() => navigation.navigate('Create')}
         activeOpacity={0.8}
       >
         <Text style={styles.btnText}>COMEÇAR</Text>
