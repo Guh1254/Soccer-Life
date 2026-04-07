@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Football Life",
+    "slug": "football-life",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "backgroundColor": "#09090F",
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#09090F"
+      },
+      "package": "com.footballlife.app"
+    },
+    "ios": {
+      "bundleIdentifier": "com.footballlife.app"
+    }
+  }
+}
